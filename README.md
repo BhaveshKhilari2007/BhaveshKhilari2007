@@ -1,18 +1,233 @@
-# 💫 About Me:
-# 👋 Hey, I'm Bhavesh Khilari<br><br>🛡️ **Cyber Security Enthusiast | Ethical Hacking Learner | Technology Explorer**<br><br>Welcome to my GitHub profile! I'm Bhavesh Khilari, a passionate Cyber Security student pursuing **B.Sc. in Cyber Security & Digital Science**. I am enthusiastic about exploring the world of cybersecurity, programming, ethical hacking, and emerging technologies.<br><br>My goal is to develop practical skills, build innovative security solutions, and contribute to creating a safer digital world.<br><br>## 🚀 About Me<br><br>- 🎓 Pursuing B.Sc. Cyber Security & Digital Science.<br>- 🛡️ Passionate about Cyber Security and Information Security.<br>- 🔐 Exploring Ethical Hacking and VAPT.<br>- 💻 Interested in Python Programming and Software Development.<br>- 🐧 Learning Linux, Kali Linux and Networking.<br>- 🌐 Exploring Web Development and Application Security.<br>- 🔍 Interested in Digital Forensics and Cybercrime Awareness.<br>- 🤖 Exploring AI-powered Cyber Security Solutions.<br>- 🚀 Building practical projects and innovative technology solutions.<br>- 💡 Aspiring Cyber Security Entrepreneur and Founder.<br><br>## 💻 Technical Interests<br><br>- Cyber Security<br>- Ethical Hacking<br>- Vulnerability Assessment & Penetration Testing (VAPT)<br>- Network Security<br>- Digital Forensics<br>- Python Programming<br>- Linux & Kali Linux<br>- Web Application Security<br>- Cryptography<br>- OSINT<br>- Artificial Intelligence<br>- Security Automation<br><br>## 🛠️ Tools & Technologies<br><br>- Python<br>- Linux<br>- Kali Linux<br>- Git & GitHub<br>- Nmap<br>- VS Code<br>- HTML, CSS & JavaScript<br>- SQLite<br>- Wireshark<br><br>## 🔥 Projects & Development<br><br>I enjoy turning ideas into practical technology solutions.<br><br>My project interests include:<br>- Cyber Security Tools<br>- Phishing Detection Systems<br>- URL Classification<br>- Email & SMS Scam Detection<br>- Network Security Tools<br>- Password Security Solutions<br>- Cyber Awareness Platforms<br>- AI-Based Security Applications<br><br>## 🎯 My Vision<br><br>My vision is to become a skilled Cyber Security Professional, develop innovative security technologies, spread cyber awareness, and establish my own Cyber Security Company.<br><br>I believe in learning through practice, building real-world solutions, and continuously improving my technical knowledge.<br><br>## 📈 My Philosophy<br><br>**Learn. Build. Secure. Innovate.**<br><br>Every project is an opportunity to learn something new. Every challenge is an opportunity to grow.<br><br>## 🤝 Let's Connect<br><br>I'm always interested in technology, cybersecurity projects, collaboration, and learning opportunities.<br><br>Let's connect, share knowledge, build innovative projects, and make the digital world safer!<br><br>⭐ Thanks for visiting my GitHub profile!<br><br>**— Bhavesh Khilari | Cyber Security Enthusiast**
+<!-- ===================================================== -->
+<!--             BHAVESH KHILARI - GITHUB PROFILE           -->
+<!--             DARK HACKER / CYBER THEME                   -->
+<!-- ===================================================== -->
 
+<div align="center">
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/share/1ARM745ksQ/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/cyber_world_security_360) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/bhavesh-khilari-3b5619382/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@Bhavesh_k1252) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@Bhavesh_k1252) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhaveshkhilari2007@gmail.com) 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00FF41&height=220&section=header&text=BHAVESH%20KHILARI&fontSize=48&fontColor=00FF41&animation=fadeIn&fontAlignY=35&desc=CYBER%20SECURITY%20%7C%20ETHICAL%20HACKING%20%7C%20TECHNOLOGY&descAlignY=55&descSize=15" width="100%"/>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![OVH](https://img.shields.io/badge/ovh-%23123F6D.svg?style=for-the-badge&logo=ovh&logoColor=#123F6D) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Deno JS](https://img.shields.io/badge/deno%20js-000000?style=for-the-badge&logo=deno&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Pug](https://img.shields.io/badge/Pug-FFF?style=for-the-badge&logo=pug&logoColor=A86454) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Realm](https://img.shields.io/badge/Realm-39477F?style=for-the-badge&logo=realm&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Gitpod](https://img.shields.io/badge/gitpod-f06611.svg?style=for-the-badge&logo=gitpod&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![TravisCI](https://img.shields.io/badge/travis%20ci-%232B2F33.svg?style=for-the-badge&logo=travis&logoColor=white) ![TeamCity](https://img.shields.io/badge/teamcity-000000.svg?style=for-the-badge&logo=teamcity&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Mocha](https://img.shields.io/badge/-mocha-%238D6748?style=for-the-badge&logo=mocha&logoColor=white) ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white) ![Prezi](https://img.shields.io/badge/Prezi-%23000000.svg?style=for-the-badge&logo=Prezi&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![PlatformIO](https://img.shields.io/badge/PlatformIO-%23222.svg?style=for-the-badge&logo=platformio&logoColor=%23f5822a) ![Homebridge](https://img.shields.io/badge/homebridge-%23491F59.svg?style=for-the-badge&logo=homebridge&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=BhaveshKhilari2007&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=BhaveshKhilari2007&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=BhaveshKhilari2007&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Cyber+Security+Enthusiast;Ethical+Hacking+Learner;Python+%26+Linux+Explorer;Network+Security+Enthusiast;Future+Cyber+Security+Entrepreneur" />
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=BhaveshKhilari2007&label=PROFILE+VIEWS&color=00ff41&style=for-the-badge" />
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=BhaveshKhilari2007&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛡️ WHO AM I?
+
+```bash
+┌──(bhavesh㉿kali)-[~]
+└─$ whoami
+
+Name       : Bhavesh Khilari
+Role       : Cyber Security Student
+Education  : B.Sc. Cyber Security & Digital Science
+Focus      : Cyber Security | Ethical Hacking | VAPT
+Interests  : Networking | Python | Linux | Digital Forensics
+Goal       : Cyber Security Professional & Entrepreneur
+Mindset    : Learn. Build. Secure. Innovate.
+```
+
+Hello! I'm **Bhavesh Khilari**, a passionate Cyber Security student interested in exploring the digital security world.
+
+I enjoy learning about cybersecurity, ethical hacking, programming, networking, and emerging technologies.
+
+My goal is to develop practical technical skills, build innovative security solutions, and contribute to making the digital world safer.
+
+---
+
+## 🚀 ABOUT ME
+
+- 🎓 Pursuing B.Sc. in Cyber Security & Digital Science.
+- 🛡️ Passionate about Cyber Security and Information Security.
+- 🔐 Exploring Ethical Hacking and VAPT.
+- 🌐 Learning Network Security and Web Application Security.
+- 🐧 Exploring Linux and Kali Linux.
+- 💻 Interested in Python Programming and Software Development.
+- 🔍 Exploring Digital Forensics and OSINT.
+- 🤖 Interested in AI-powered Cyber Security Solutions.
+- 🚀 Building practical projects and exploring innovative technologies.
+- 💡 Aspiring Cyber Security Entrepreneur and Founder.
+
+---
+
+## ⚡ CYBER SECURITY DOMAINS
+
+<div align="center">
+
+| Domain | Area of Interest |
+|:---:|:---|
+| 🔐 | Ethical Hacking |
+| 🛡️ | Network Security |
+| 🌐 | Web Application Security |
+| 🔍 | Vulnerability Assessment & Penetration Testing |
+| 🕵️ | Digital Forensics |
+| 🧠 | OSINT |
+| 🔑 | Cryptography |
+| 🤖 | AI in Cyber Security |
+| ⚙️ | Security Automation |
+| 🚨 | Cybercrime Awareness |
+
+</div>
+
+---
+
+## 💻 TECH STACK & TECHNOLOGIES
+
+### 👨‍💻 Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,php,bash,powershell" />
+</p>
+
+### 🌐 Web Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,react" />
+</p>
+
+### 🐧 Operating Systems & Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=linux,kali,windows,git,github,vscode" />
+</p>
+
+### 🗄️ Databases & Cloud
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb,googlecloud" />
+</p>
+
+### 🔐 Cyber Security Tools
+
+<p>
+<img src="https://img.shields.io/badge/Nmap-004170?style=for-the-badge&logo=nmap&logoColor=white" />
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+<img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" />
+<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" />
+<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+</p>
+
+---
+
+## 🔥 PROJECTS & DEVELOPMENT
+
+I enjoy transforming ideas into practical technology solutions.
+
+Some areas I am interested in developing:
+
+| Project Area | Description |
+|---|---|
+| 🛡️ Phishing Detection | Identifying suspicious websites and links |
+| 🔗 URL Classification | Classifying URLs based on security indicators |
+| 📧 Scam Detection | Email and SMS fraud detection |
+| 🔐 Password Security | Password strength and security solutions |
+| 🌐 Network Security | Network monitoring and analysis tools |
+| 🤖 AI Security | AI-powered cybersecurity applications |
+| 🚨 Cyber Awareness | Cyber safety and awareness platforms |
+| 🔍 Security Automation | Automating security-related tasks |
+
+---
+
+## 📊 GITHUB STATISTICS
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=BhaveshKhilari2007&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=FFFFFF&include_all_commits=true" width="49%" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=BhaveshKhilari2007&theme=chartreuse-dark&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" width="49%" />
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BhaveshKhilari2007&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00FF41&text_color=FFFFFF" width="50%" />
+
+</div>
+
+---
+
+## 🐍 CONTRIBUTION SNAKE
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/BhaveshKhilari2007/BhaveshKhilari2007/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+## 🎯 MY VISION
+
+My vision is to become a skilled **Cyber Security Professional**, develop innovative security technologies, and establish my own Cyber Security Company.
+
+I believe in:
+
+- Continuous Learning
+- Practical Implementation
+- Ethical Hacking
+- Innovation & Creativity
+- Digital Safety & Awareness
+- Building Real-World Solutions
+
+---
+
+## 💡 MY PHILOSOPHY
+
+<div align="center">
+
+### `LEARN. BUILD. SECURE. INNOVATE.`
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Think+Like+a+Hacker;Work+Like+an+Engineer;Secure+Like+a+Professional;Never+Stop+Learning" />
+
+</div>
+
+---
+
+## 🌐 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://www.instagram.com/cyber_world_security_360/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/bhavesh-khilari-3b5619382/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://x.com/Bhavesh_K1252">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+
+<a href="https://www.facebook.com/share/1ARM745ksQ/">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+</a>
+
+<a href="https://www.youtube.com/@Bhavesh_k1252">
+<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+</a>
+
+<a href="mailto:bhaveshkhilari2007@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 🔐 CYBER SECURITY IS NOT JUST A SKILL, IT'S A RESPONSIBILITY.
+
+**Thanks for visiting my GitHub Profile!**
+
+⭐ If you like my work, consider following me on GitHub.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003300,100:000000&height=120&section=footer" width="100%"/>
+
+**© Bhavesh Khilari | Learn • Build • Secure • Innovate**
+
+</div>
